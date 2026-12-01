@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#learn">Learn AI</a></li>
+    <li><a href="#tools">AI Tools</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#paths">Learning Paths</a></li>
+    <li><a href="#quiz">AI Quiz</a></li>
+    <li><a href="#dashboard">Dashboard</a></li>
+    <li><a href="#profile">My Profile</a></li>
+    <li><a href="#showcase">Project Showcase</a></li>
+    <li><a href="#analytics">Learning Analytics</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    </ul>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <p class="tagline">
+                YOUR AI LEARNING JOURNEY STARTS HERE
+            </p>
+
+            <h1>
+                Explore the World of
+                <span>Artificial Intelligence</span>
+            </h1>
+
+            <p>
+                Discover AI concepts, learn Python,
+                explore machine learning and find
+                useful AI tools — all in one place.
+            </p>
+
+            <a href="#learn" class="btn">Start Learning</a>
+
+        </div>
+    </section>
+
+    <!-- Learning Resource Library -->
+    <section class="learning" id="learn">
+
+        <h2>Explore Learning Resources</h2>
+
+        <p class="section-description">
+            Find free resources and start learning new skills.
+        </p>
+
+        <!-- Search and Filter -->
+        <div class="resource-controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search learning resources..."
+            >
+
+            <select id="categoryFilter">
+                <option value="All">All Categories</option>
+                <option value="AI">Artificial Intelligence</option>
+                <option value="Python">Python</option>
+                <option value="ML">Machine Learning</option>
+            </select>
+
+        </div>
+
+        <!-- Dynamic Resource Cards -->
+        <div class="card-container" id="resourcesGrid"></div>
+
+        <!-- No Results Message -->
+        <p id="noResults" class="no-results" hidden>
+            No resources found. Try another search.
+        </p>
+
+    </section>
+
+
+<!-- Premium AI Tools Directory -->
+<section class="tools-section" id="tools">
+
+    <div class="tools-heading">
+        <span class="tools-label">DISCOVER • EXPLORE • CREATE</span>
+
+        <h2>Explore Powerful AI Tools</h2>
+
+        <p>
+            Discover intelligent tools that help you learn,
+            create, research and work smarter.
+        </p>
+    </div>
+
+    <div class="tools-grid">
+
+        <!-- ChatGPT -->
+        <div class="tool-card">
+            <div class="tool-top">
+                <div class="tool-icon chatgpt">✳</div>
+                <span class="tool-tag">AI Assistant</span>
+            </div>
+
+            <h3>ChatGPT</h3>
+
+            <p>
+                Ask questions, generate ideas, learn concepts
+                and get help with everyday tasks.
+            </p>
+
+            <a href="https://chatgpt.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Explore Tool ↗
+            </a>
+        </div>
+
+        <!-- Gemini -->
+        <div class="tool-card">
+            <div class="tool-top">
+                <div class="tool-icon gemini">✦</div>
+                <span class="tool-tag">AI Assistant</span>
+            </div>
+
+            <h3>Google Gemini</h3>
+
+            <p>
+                Explore Google's AI assistant for research,
+                learning and creative tasks.
+            </p>
+
+            <a href="https://gemini.google.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Explore Tool ↗
+            </a>
+        </div>
+
+        <!-- Copilot -->
+        <div class="tool-card">
+            <div class="tool-top">
+                <div class="tool-icon copilot">◈</div>
+                <span class="tool-tag">Productivity</span>
+            </div>
+
+            <h3>Microsoft Copilot</h3>
+
+            <p>
+                Get assistance with questions, ideas,
+                writing and productivity.
+            </p>
+
+            <a href="https://copilot.microsoft.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Explore Tool ↗
+            </a>
+        </div>
+
+        <!-- Canva -->
+        <div class="tool-card">
+            <div class="tool-top">
+                <div class="tool-icon canva">C</div>
+                <span class="tool-tag">Design</span>
+            </div>
+
+            <h3>Canva AI</h3>
+
+            <p>
+                Create visual designs and explore
+                AI-powered creative features.
+            </p>
+
+            <a href="https://www.canva.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Explore Tool ↗
+            </a>
+        </div>
+
+        <!-- Perplexity -->
+        <div class="tool-card">
+            <div class="tool-top">
+                <div class="tool-icon perplexity">P</div>
+                <span class="tool-tag">Research</span>
+            </div>
+
+            <h3>Perplexity AI</h3>
+
+            <p>
+                Explore AI-powered search and research
+                with linked information sources.
+            </p>
+
+            <a href="https://www.perplexity.ai/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Explore Tool ↗
+            </a>
+        </div>
+
+        <!-- Hugging Face -->
+        <div class="tool-card">
+            <div class="tool-top">
+                <div class="tool-icon huggingface">🤗</div>
+                <span class="tool-tag">AI Development</span>
+            </div>
+
+            <h3>Hugging Face</h3>
+
+            <p>
+                Discover AI models, datasets and
+                machine learning applications.
+            </p>
+
+            <a href="https://huggingface.co/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Explore Tool ↗
+            </a>
+        </div>
+
+    </div>
+
+    <div class="tools-footer">
+        <p>Explore new possibilities with Artificial Intelligence.</p>
+    </div>
+
+</section>
+
+
+<!-- LEARNING PATHS SECTION -->
+
+<section class="paths-section" id="paths">
+
+    <div class="paths-heading">
+        <span class="paths-label">YOUR PERSONAL LEARNING JOURNEY</span>
+
+        <h2>Choose Your Learning Path</h2>
+
+        <p>
+            Follow a structured roadmap and build your
+            technical skills one step at a time.
+        </p>
+    </div>
+
+    <div class="paths-grid">
+
+        <!-- PYTHON PATH -->
+        <div class="path-card">
+            <div class="path-number">01</div>
+
+            <span class="path-category">PROGRAMMING</span>
+
+            <h3>Python Programming</h3>
+
+            <p>
+                Build your programming foundation
+                with Python and practical exercises.
+            </p>
+
+            <ul>
+                <li>Python Fundamentals</li>
+                <li>Variables and Data Types</li>
+                <li>Loops and Functions</li>
+                <li>Practice Programs</li>
+            </ul>
+
+            <a href="https://www.kaggle.com/learn/python"
+               target="_blank"
+               rel="noopener noreferrer">
+                Start Python Path →
+            </a>
+        </div>
+
+        <!-- AI PATH -->
+        <div class="path-card">
+            <div class="path-number">02</div>
+
+            <span class="path-category">ARTIFICIAL INTELLIGENCE</span>
+
+            <h3>AI Foundations</h3>
+
+            <p>
+                Understand artificial intelligence,
+                its applications and modern technologies.
+            </p>
+
+            <ul>
+                <li>Introduction to AI</li>
+                <li>Types of AI</li>
+                <li>Generative AI</li>
+                <li>Responsible AI</li>
+            </ul>
+
+            <a href="https://www.elementsofai.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Start AI Path →
+            </a>
+        </div>
+
+        <!-- MACHINE LEARNING PATH -->
+        <div class="path-card">
+            <div class="path-number">03</div>
+
+            <span class="path-category">DATA SCIENCE</span>
+
+            <h3>Machine Learning</h3>
+
+            <p>
+                Explore how computers learn from data
+                and make predictions.
+            </p>
+
+            <ul>
+                <li>ML Fundamentals</li>
+                <li>Datasets and Features</li>
+                <li>Model Training</li>
+                <li>Prediction and Evaluation</li>
+            </ul>
+
+            <a href="https://developers.google.com/machine-learning/crash-course"
+               target="_blank"
+               rel="noopener noreferrer">
+                Start ML Path →
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- AI KNOWLEDGE QUIZ -->
+
+<section class="quiz-section" id="quiz">
+
+    <div class="quiz-heading">
+        <span class="quiz-label">TEST YOUR KNOWLEDGE</span>
+
+        <h2>AI Knowledge Challenge</h2>
+
+        <p>
+            Answer these questions and discover
+            how much you know about Artificial Intelligence.
+        </p>
+    </div>
+
+    <div class="quiz-box">
+
+        <div class="quiz-top">
+            <span id="questionCounter">Question 1 of 5</span>
+            <span id="quizScore">Score: 0</span>
+        </div>
+
+        <div class="quiz-progress">
+            <div id="quizProgressBar"></div>
+        </div>
+
+        <h3 id="questionText">
+            Ready to test your AI knowledge?
+        </h3>
+
+        <div id="answerOptions" class="answer-options"></div>
+
+        <p id="quizFeedback" class="quiz-feedback"></p>
+
+        <button id="nextQuestionBtn" class="quiz-btn" hidden>
+            Next Question →
+        </button>
+
+        <button id="startQuizBtn" class="quiz-btn">
+            Start Quiz
+        </button>
+
+        <div id="quizResult" class="quiz-result" hidden></div>
+
+    </div>
+
+</section>
+
+
+<!-- STUDENT DASHBOARD -->
+
+<section class="dashboard-section" id="dashboard">
+
+    <div class="dashboard-heading">
+        <span class="dashboard-label">YOUR LEARNING OVERVIEW</span>
+
+        <h2>Student Dashboard</h2>
+
+        <p>
+            Track your learning journey and monitor
+            your progress in one place.
+        </p>
+    </div>
+
+    <!-- Statistics -->
+    <div class="dashboard-stats">
+
+        <div class="stat-card">
+            <span class="stat-icon">📚</span>
+            <p>Learning Paths</p>
+            <h3 id="totalPaths">3</h3>
+        </div>
+
+        <div class="stat-card">
+            <span class="stat-icon">🏆</span>
+            <p>Completed Paths</p>
+            <h3 id="completedPaths">0</h3>
+        </div>
+
+        <div class="stat-card">
+            <span class="stat-icon">📈</span>
+            <p>Overall Progress</p>
+            <h3 id="overallProgress">0%</h3>
+        </div>
+
+    </div>
+
+    <!-- Overall Progress -->
+    <div class="overall-progress-card">
+
+        <div class="progress-title">
+            <h3>Your Learning Progress</h3>
+            <span id="progressPercentage">0%</span>
+        </div>
+
+        <div class="dashboard-progress">
+            <div id="overallProgressBar"></div>
+        </div>
+
+        <p>Complete your learning paths to increase your progress.</p>
+
+    </div>
+
+    <!-- Individual Learning Paths -->
+    <div class="dashboard-paths">
+
+        <h3>My Learning Paths</h3>
+
+        <div class="dashboard-path-card">
+
+            <div>
+                <h4>Python Programming</h4>
+                <p>Programming Fundamentals</p>
+            </div>
+
+            <button class="complete-path-btn"
+                    data-path="python">
+                Mark as Completed
+            </button>
+
+        </div>
+
+        <div class="dashboard-path-card">
+
+            <div>
+                <h4>Artificial Intelligence</h4>
+                <p>AI Foundations</p>
+            </div>
+
+            <button class="complete-path-btn"
+                    data-path="ai">
+                Mark as Completed
+            </button>
+
+        </div>
+
+        <div class="dashboard-path-card">
+
+            <div>
+                <h4>Machine Learning</h4>
+                <p>Machine Learning Fundamentals</p>
+            </div>
+
+            <button class="complete-path-btn"
+                    data-path="ml">
+                Mark as Completed
+            </button>
+
+        </div>
+
+    </div>
+
+    <button id="resetProgressBtn" class="reset-progress-btn">
+        Reset My Progress
+    </button>
+
+    <p id="dashboardMessage" class="dashboard-message"></p>
+
+</section>
+
+
+<!-- STUDENT PROFILE SECTION -->
+
+<section class="profile-section" id="profile">
+
+    <div class="profile-heading">
+        <span class="profile-label">YOUR PERSONAL SPACE</span>
+
+        <h2>My Learning Profile</h2>
+
+        <p>
+            Personalise your learning experience
+            and keep your goals in focus.
+        </p>
+    </div>
+
+    <div class="profile-card">
+
+        <div class="profile-avatar">👤</div>
+
+        <h3 id="profileWelcome">Welcome, Student!</h3>
+
+        <p class="profile-description">
+            Set up your profile to personalise your learning journey.
+        </p>
+
+        <form id="profileForm">
+
+            <label for="studentName">Your Name</label>
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter your name"
+                maxlength="40"
+                required
+            >
+
+            <label for="learningGoal">Main Learning Goal</label>
+            <select id="learningGoal" required>
+                <option value="">Choose your goal</option>
+                <option value="Become an AI Developer">Become an AI Developer</option>
+                <option value="Learn Python Programming">Learn Python Programming</option>
+                <option value="Explore Data Science">Explore Data Science</option>
+                <option value="Master Machine Learning">Master Machine Learning</option>
+                <option value="Improve Technical Skills">Improve Technical Skills</option>
+            </select>
+
+            <label for="skillLevel">Current Skill Level</label>
+            <select id="skillLevel" required>
+                <option value="">Choose your level</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <button type="submit" class="profile-save-btn">
+                Save My Profile
+            </button>
+
+        </form>
+
+        <p id="profileMessage" class="profile-message"></p>
+
+    </div>
+
+</section>
+
+<!-- AI PROJECT SHOWCASE -->
+<section class="showcase-section" id="showcase">
+
+    <div class="showcase-heading">
+        <span class="showcase-label">BUILD SOMETHING AMAZING</span>
+        <h2>AI Project Showcase</h2>
+        <p>Explore practical project ideas and discover what you can build with AI.</p>
+    </div>
+
+    <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="beginner">Beginner</button>
+        <button class="filter-btn" data-filter="intermediate">Intermediate</button>
+        <button class="filter-btn" data-filter="advanced">Advanced</button>
+    </div>
+
+    <div class="showcase-grid">
+
+        <div class="showcase-card" data-category="beginner">
+            <span class="project-level beginner-level">Beginner</span>
+            <div class="project-icon">🐍</div>
+            <h3>Student Marks Analyzer</h3>
+            <p>Analyze student performance using Python, calculate averages and generate charts.</p>
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Matplotlib</span>
+            </div>
+        </div>
+
+        <div class="showcase-card" data-category="beginner">
+            <span class="project-level beginner-level">Beginner</span>
+            <div class="project-icon">🌐</div>
+            <h3>AI Learning Hub</h3>
+            <p>Create a learning platform with AI resources, tools, quizzes and student progress tracking.</p>
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+        </div>
+
+        <div class="showcase-card" data-category="intermediate">
+            <span class="project-level intermediate-level">Intermediate</span>
+            <div class="project-icon">📊</div>
+            <h3>Flight Price Prediction</h3>
+            <p>Explore flight price data and build a machine learning model to predict ticket prices.</p>
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Machine Learning</span>
+            </div>
+        </div>
+
+        <div class="showcase-card" data-category="intermediate">
+            <span class="project-level intermediate-level">Intermediate</span>
+            <div class="project-icon">🛒</div>
+            <h3>Smart Logistics System</h3>
+            <p>Explore route optimization and intelligent delivery planning using data and algorithms.</p>
+            <div class="project-tags">
+                <span>Python</span>
+                <span>Data Analysis</span>
+                <span>Algorithms</span>
+            </div>
+        </div>
+
+        <div class="showcase-card" data-category="advanced">
+            <span class="project-level advanced-level">Advanced</span>
+            <div class="project-icon">🌪️</div>
+            <h3>Disaster Response Platform</h3>
+            <p>Design an AI-powered dashboard for disaster predictions, emergency incidents and resource management.</p>
+            <div class="project-tags">
+                <span>React</span>
+                <span>JavaScript</span>
+                <span>AI Concepts</span>
+            </div>
+        </div>
+
+        <div class="showcase-card" data-category="advanced">
+            <span class="project-level advanced-level">Advanced</span>
+            <div class="project-icon">🤖</div>
+            <h3>AI Chatbot Assistant</h3>
+            <p>Build an interactive chatbot interface that can respond to user questions using an AI service.</p>
+            <div class="project-tags">
+                <span>Python</span>
+                <span>NLP</span>
+                <span>AI</span>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="noProjectsMessage" class="no-projects-message">
+        No projects found in this category.
+    </p>
+
+</section>
+
+<!-- LEARNING ANALYTICS DASHBOARD -->
+<section class="analytics-section" id="analytics">
+
+    <div class="analytics-heading">
+        <span class="analytics-label">YOUR LEARNING INSIGHTS</span>
+        <h2>Learning Analytics</h2>
+        <p>Track your learning progress and personal development.</p>
+    </div>
+
+    <div class="analytics-grid">
+
+        <div class="analytics-card">
+            <div class="analytics-icon">📚</div>
+            <p>Total Learning Paths</p>
+            <h3 id="analyticsTotal">3</h3>
+        </div>
+
+        <div class="analytics-card">
+            <div class="analytics-icon">✅</div>
+            <p>Completed Paths</p>
+            <h3 id="analyticsCompleted">0</h3>
+        </div>
+
+        <div class="analytics-card">
+            <div class="analytics-icon">📈</div>
+            <p>Overall Progress</p>
+            <h3 id="analyticsPercent">0%</h3>
+        </div>
+
+    </div>
+
+    <div class="analytics-progress-card">
+        <h3>Your Learning Progress</h3>
+
+        <div class="analytics-progress-track">
+            <div id="analyticsProgressFill"
+                 class="analytics-progress-fill"></div>
+        </div>
+
+        <p id="analyticsProgressText">
+            You have completed 0 out of 3 learning paths.
+        </p>
+    </div>
+
+    <div class="analytics-goal-card">
+        <h3>Personal Learning Overview</h3>
+
+        <div class="analytics-detail">
+            <span>Learning Goal</span>
+            <strong id="analyticsGoal">Not set</strong>
+        </div>
+
+        <div class="analytics-detail">
+            <span>Current Skill Level</span>
+            <strong id="analyticsLevel">Not set</strong>
+        </div>
+    </div>
+
+</section>
+
+<!-- ACHIEVEMENTS AND CERTIFICATES -->
+<section class="achievement-section" id="achievements">
+
+    <div class="achievement-heading">
+        <span class="achievement-label">CELEBRATE YOUR PROGRESS</span>
+        <h2>Achievements & Certificates</h2>
+        <p>Every completed milestone brings you one step closer to your goals.</p>
+    </div>
+
+    <div class="achievement-grid">
+
+        <div class="achievement-card" id="firstStepBadge">
+            <div class="achievement-icon">🌱</div>
+            <h3>First Step</h3>
+            <p>Complete your first learning path.</p>
+            <span class="achievement-status">Locked</span>
+        </div>
+
+        <div class="achievement-card" id="halfwayBadge">
+            <div class="achievement-icon">🔥</div>
+            <h3>Halfway Hero</h3>
+            <p>Complete at least two learning paths.</p>
+            <span class="achievement-status">Locked</span>
+        </div>
+
+        <div class="achievement-card" id="masterBadge">
+            <div class="achievement-icon">🏆</div>
+            <h3>AI Learning Master</h3>
+            <p>Complete all three learning paths.</p>
+            <span class="achievement-status">Locked</span>
+        </div>
+
+        <div class="achievement-card" id="quizBadge">
+            <div class="achievement-icon">🧠</div>
+            <h3>Quiz Champion</h3>
+            <p>Achieve a perfect score in the AI Knowledge Quiz.</p>
+            <span class="achievement-status">Locked</span>
+        </div>
+
+    </div>
+
+    <div class="certificate-card">
+
+        <div class="certificate-icon">🎓</div>
+
+        <h3>Your Learning Certificate</h3>
+
+        <p>
+            Complete all three learning paths to unlock your
+            AI Learning Hub certificate.
+        </p>
+
+        <button id="viewCertificateBtn" class="certificate-btn" disabled>
+            View My Certificate
+        </button>
+
+        <p id="certificateStatus" class="certificate-status">
+            Certificate locked — complete all learning paths first.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATE PREVIEW -->
+<div class="certificate-overlay" id="certificateOverlay">
+
+    <div class="certificate-document" id="certificateDocument">
+
+        <div class="certificate-border">
+
+            <div class="certificate-top-label">
+                AI LEARNING HUB
+            </div>
+
+            <div class="certificate-star">✦</div>
+
+            <h2>CERTIFICATE</h2>
+            <h3>OF COMPLETION</h3>
+
+            <p class="certificate-intro">
+                This certificate is proudly presented to
+            </p>
+
+            <h1 id="certificateStudentName">Student Name</h1>
+
+            <p class="certificate-description">
+                for successfully completing all three learning paths
+                on the AI Learning Hub and demonstrating commitment
+                to continuous learning.
+            </p>
+
+            <div class="certificate-footer">
+                <div>
+                    <strong>AI Learning Hub</strong>
+                    <span>Learning Platform</span>
+                </div>
+
+                <div>
+                    <strong id="certificateDate">Date</strong>
+                    <span>Date of Completion</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="certificate-actions">
+        <button id="printCertificateBtn" class="certificate-btn">
+            Print / Save as PDF
+        </button>
+
+        <button id="closeCertificateBtn" class="certificate-close-btn">
+            Close
+        </button>
+    </div>
+
+</div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>About AI Learning Hub</h2>
+
+        <p>
+            AI Learning Hub is a student-friendly educational
+            website designed to make learning Artificial
+            Intelligence and related technologies easier
+            and more accessible.
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 AI Learning Hub | Educational Project</p>
+    </footer>
+
+    <!-- JavaScript Connection -->
+    <script src="script.js"></script>
+
+</body>
+</html>
